@@ -32,7 +32,6 @@
     <string name="text_size">Schriftgröße</string>
     <string name="text_size_sample">Willkommen! Das ist ein Beispieltext.</string>
     <string name="app_language">Sprache der App</string>
-    <string name="lang_system">Wie das Telefon</string>
     <string name="lang_ku">Kurmancî</string>
     <string name="lang_de">Deutsch</string>
     <string name="lang_en">Englisch</string>
@@ -51,4 +50,6 @@
     <string name="process_text_label">Mit Peyv prüfen</string>
     <string name="apply">Übernehmen</string>
     <string name="copy">Kopieren</string>
+    <string name="welcome_image_label">Porträt von Abdullah Öcalan</string>
+    <string name="welcome_quote">„Um schreiben zu können, muss die Seele erfüllt sein und überströmen.“</string>
 </resources>

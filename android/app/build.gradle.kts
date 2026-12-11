@@ -75,6 +75,9 @@ android {
         // Dictionaries are copied to private storage on first start; keep
         // them uncompressed in the APK so that copying is cheap.
         noCompress += listOf("dic", "aff")
+        // Only the languages of the interface, also for texts that come
+        // from the libraries.
+        localeFilters += listOf("en", "ku", "tr", "de", "ar", "fa")
     }
     dependenciesInfo {
         // No Google-signed dependency blob in the APK (F-Droid policy).

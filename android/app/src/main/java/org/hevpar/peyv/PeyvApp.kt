@@ -9,6 +9,7 @@ class PeyvApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        Settings.applyDefaultUiLanguage(this)
         engine = SpellEngine(this)
         engine.preload(Settings.checkLang(this))
     }

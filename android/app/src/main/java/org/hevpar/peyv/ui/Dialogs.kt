@@ -113,12 +113,7 @@ fun TextSizeDialog(size: Int, onChange: (Int) -> Unit, onDismiss: () -> Unit) {
 
 @Composable
 fun UiLanguageDialog(current: String, onPick: (String) -> Unit, onDismiss: () -> Unit) {
-    val options = listOf(
-        "" to stringResource(R.string.lang_system),
-        "ku" to "Kurmancî",
-        "de" to "Deutsch",
-        "en" to "English",
-    )
+    val options = org.hevpar.peyv.Settings.uiLanguages
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.app_language)) },

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="editor_placeholder">اكتب هنا…</string>
+    <string name="editor_label">النص</string>
+    <string name="no_suggestions">لا توجد اقتراحات</string>
+    <string name="add_to_dictionary">أضف إلى كلماتي</string>
+    <string name="ignore">تجاهل</string>
+    <plurals name="words">
+        <item quantity="zero">%d كلمة</item>
+        <item quantity="one">كلمة واحدة</item>
+        <item quantity="two">كلمتان</item>
+        <item quantity="few">%d كلمات</item>
+        <item quantity="many">%d كلمة</item>
+        <item quantity="other">%d كلمة</item>
+    </plurals>
+    <plurals name="errors">
+        <item quantity="zero">%d خطأ</item>
+        <item quantity="one">خطأ واحد</item>
+        <item quantity="two">خطآن</item>
+        <item quantity="few">%d أخطاء</item>
+        <item quantity="many">%d خطأً</item>
+        <item quantity="other">%d خطأ</item>
+    </plurals>
+    <string name="next_error">الخطأ التالي</string>
+    <string name="no_errors">لا توجد أخطاء</string>
+    <string name="loading_dictionary">جارٍ تحميل القاموس…</string>
+    <string name="dictionary_failed">تعذّر تحميل القاموس</string>
+    <string name="not_utf8">هذا الملف ليس بترميز UTF-8. فتحه Peyv كنص Windows. استخدم «حفظ باسم» للإبقاء على الملف الأصلي كما هو.</string>
+    <string name="untitled">مستند جديد</string>
+    <string name="check_language">لغة التدقيق الإملائي</string>
+    <string name="share">مشاركة</string>
+    <string name="more">المزيد</string>
+    <string name="new_document">مستند جديد</string>
+    <string name="open">فتح</string>
+    <string name="save">حفظ</string>
+    <string name="save_as">حفظ باسم</string>
+    <string name="my_dictionary">كلماتي</string>
+    <string name="my_dictionary_empty">لا توجد كلمات بعد. تظهر هنا الكلمات التي تضيفها إلى قاموسك.</string>
+    <string name="remove_word">إزالة %s</string>
+    <string name="text_size">حجم النص</string>
+    <string name="text_size_sample">أهلاً بك! هذا نص للتجربة.</string>
+    <string name="app_language">لغة التطبيق</string>
+    <string name="lang_ku">الكرمانجية</string>
+    <string name="lang_de">الألمانية</string>
+    <string name="lang_en">الإنجليزية</string>
+    <string name="about">حول Peyv</string>
+    <string name="about_text">يساعدك Peyv على كتابة الكرمانجية وتدقيق إملائها على هاتفك. يعمل دون إنترنت ولا يرسل أي شيء. تبقى نصوصك معك.</string>
+    <string name="about_credits">طوّر Merg، أحد مطوّري Hevpar، تطبيق Peyv. قاموس الكرمانجية: KurdishHunspell من إعداد Sina Ahmadi (CC BY-SA 4.0). الألمانية: igerman98 (GPL). الإنجليزية: SCOWL (MIT وBSD). التدقيق الإملائي: Hunspell (LGPL وMPL). Peyv برنامج حر بموجب رخصة GNU GPL الإصدار 3 أو أحدث.</string>
+    <string name="unsaved_title">لم يُحفظ</string>
+    <string name="unsaved_text">لم تُحفظ تغييراتك بعد. هل تريد التخلي عنها؟</string>
+    <string name="discard">تخلَّ عنها</string>
+    <string name="cancel">إلغاء</string>
+    <string name="close">إغلاق</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="save_failed">تعذّر الحفظ</string>
+    <string name="open_failed">تعذّر فتح الملف</string>
+    <string name="process_text_title">تدقيق الإملاء</string>
+    <string name="process_text_label">تدقيق باستخدام Peyv</string>
+    <string name="apply">تطبيق</string>
+    <string name="copy">نسخ</string>
+    <string name="welcome_image_label">صورة عبد الله أوجلان</string>
+    <string name="welcome_quote">“لكي يستطيع المرء أن يكتب، يجب أن تفيض روحه.”</string>
+</resources>

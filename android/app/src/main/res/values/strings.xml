@@ -33,7 +33,6 @@
     <string name="text_size">Text size</string>
     <string name="text_size_sample">Welcome! This is a sample text.</string>
     <string name="app_language">App language</string>
-    <string name="lang_system">Same as phone</string>
     <string name="lang_ku">Kurmanji</string>
     <string name="lang_de">German</string>
     <string name="lang_en">English</string>
@@ -52,4 +51,6 @@
     <string name="process_text_label">Check with Peyv</string>
     <string name="apply">Apply</string>
     <string name="copy">Copy</string>
+    <string name="welcome_image_label">Portrait of Abdullah Öcalan</string>
+    <string name="welcome_quote">“To be able to write, the soul must be full and overflowing.”</string>
 </resources>

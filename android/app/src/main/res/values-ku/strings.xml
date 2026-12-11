@@ -32,7 +32,6 @@
     <string name="text_size">Mezinahiya nivîsê</string>
     <string name="text_size_sample">Bi xêr hatî! Ev nivîseke mînak e.</string>
     <string name="app_language">Zimanê sepanê</string>
-    <string name="lang_system">Wek telefonê</string>
     <string name="lang_ku">Kurmancî</string>
     <string name="lang_de">Almanî</string>
     <string name="lang_en">Îngilîzî</string>
@@ -51,4 +50,6 @@
     <string name="process_text_label">Bi Peyvê kontrol bike</string>
     <string name="apply">Bi kar bîne</string>
     <string name="copy">Kopî bike</string>
+    <string name="welcome_image_label">Portreya Abdullah Öcalan</string>
+    <string name="welcome_quote">“Ji bo ku mirov bikaribe binivîse, divê ruhê wî tije bibe û biherike.”</string>
 </resources>

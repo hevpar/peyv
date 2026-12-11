@@ -21,7 +21,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.AssistChipDefaults
 import androidx.compose.material3.FilledTonalButton
@@ -33,6 +33,7 @@ import androidx.compose.material3.SuggestionChip
 import androidx.compose.material3.SuggestionChipDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -48,6 +49,8 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
@@ -78,6 +81,10 @@ fun EditorField(
     val density = LocalDensity.current
     val placeholder = stringResource(R.string.editor_placeholder)
     val hint = stringResource(R.string.editor_label)
+    // Peyv checks Latin script only. The writing area keeps left to right
+    // also when the interface is Arabic or Persian, so text and the wavy
+    // lines under misspelled words stay in their place.
+    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
     Box(
         modifier
             .fillMaxSize()
@@ -146,6 +153,7 @@ fun EditorField(
                 }
             },
         )
+    }
     }
 }
 
@@ -240,7 +248,7 @@ fun StatusBar(state: EditorState, onNext: (Issue) -> Unit) {
                 state.issues.isNotEmpty() -> FilledTonalButton(onClick = { state.nextIssue()?.let(onNext) }) {
                     Text(pluralStringResource(R.plurals.errors, state.issues.size, state.issues.size))
                     Spacer(Modifier.width(4.dp))
-                    Icon(Icons.Filled.KeyboardArrowRight, contentDescription = stringResource(R.string.next_error))
+                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = stringResource(R.string.next_error))
                 }
                 state.value.text.isNotBlank() -> Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Filled.Check, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(18.dp))

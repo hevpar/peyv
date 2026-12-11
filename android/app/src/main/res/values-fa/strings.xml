@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- \u200c is the zero width non-joiner that Persian spelling needs. -->
+<resources>
+    <string name="editor_placeholder">اینجا بنویسید…</string>
+    <string name="editor_label">متن</string>
+    <string name="no_suggestions">پیشنهادی نیست</string>
+    <string name="add_to_dictionary">افزودن به واژگان من</string>
+    <string name="ignore">نادیده بگیر</string>
+    <plurals name="words">
+        <item quantity="one">%d واژه</item>
+        <item quantity="other">%d واژه</item>
+    </plurals>
+    <plurals name="errors">
+        <item quantity="one">%d خطا</item>
+        <item quantity="other">%d خطا</item>
+    </plurals>
+    <string name="next_error">خطای بعدی</string>
+    <string name="no_errors">بدون خطا</string>
+    <string name="loading_dictionary">در حال بارگذاری فرهنگ لغت…</string>
+    <string name="dictionary_failed">فرهنگ لغت بارگذاری نشد</string>
+    <string name="not_utf8">این پرونده UTF-8 نیست. Peyv آن را به شکل متن Windows باز کرد. برای نگه داشتن پرونده اصلی، از «ذخیره با نام دیگر» استفاده کنید.</string>
+    <string name="untitled">سند جدید</string>
+    <string name="check_language">زبان بررسی املا</string>
+    <string name="share">هم\u200cرسانی</string>
+    <string name="more">بیشتر</string>
+    <string name="new_document">سند جدید</string>
+    <string name="open">باز کردن</string>
+    <string name="save">ذخیره</string>
+    <string name="save_as">ذخیره با نام دیگر</string>
+    <string name="my_dictionary">واژگان من</string>
+    <string name="my_dictionary_empty">هنوز واژه\u200cای نیست. واژه\u200cهایی که به فرهنگ لغت خود می\u200cافزایید، اینجا دیده می\u200cشوند.</string>
+    <string name="remove_word">حذف %s</string>
+    <string name="text_size">اندازه متن</string>
+    <string name="text_size_sample">خوش آمدید! این یک متن نمونه است.</string>
+    <string name="app_language">زبان برنامه</string>
+    <string name="lang_ku">کرمانجی</string>
+    <string name="lang_de">آلمانی</string>
+    <string name="lang_en">انگلیسی</string>
+    <string name="about">درباره Peyv</string>
+    <string name="about_text">با Peyv می\u200cتوانید روی گوشی خود کرمانجی بنویسید و املای آن را بررسی کنید. بدون اینترنت کار می\u200cکند و چیزی نمی\u200cفرستد. متن\u200cهای شما نزد خودتان می\u200cماند.</string>
+    <string name="about_credits">Peyv را Merg، یکی از توسعه\u200cدهندگان Hevpar، ساخته است. فرهنگ لغت کرمانجی: KurdishHunspell از Sina Ahmadi (CC BY-SA 4.0). آلمانی: igerman98 (GPL). انگلیسی: SCOWL (MIT و BSD). بررسی املا: Hunspell (LGPL و MPL). Peyv نرم\u200cافزاری آزاد با مجوز GNU GPL نسخه ۳ یا بالاتر است.</string>
+    <string name="unsaved_title">ذخیره نشده</string>
+    <string name="unsaved_text">تغییرات شما هنوز ذخیره نشده است. کنار گذاشته شوند؟</string>
+    <string name="discard">کنار بگذار</string>
+    <string name="cancel">لغو</string>
+    <string name="close">بستن</string>
+    <string name="saved">ذخیره شد</string>
+    <string name="save_failed">ذخیره نشد</string>
+    <string name="open_failed">پرونده باز نشد</string>
+    <string name="process_text_title">بررسی املا</string>
+    <string name="process_text_label">بررسی با Peyv</string>
+    <string name="apply">اعمال</string>
+    <string name="copy">کپی</string>
+    <string name="welcome_image_label">پرتره عبدالله اوجالان</string>
+    <string name="welcome_quote">“برای آن\u200cکه انسان بتواند بنویسد، باید روحش لبریز شود.”</string>
+</resources>

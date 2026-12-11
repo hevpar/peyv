@@ -17,7 +17,10 @@ Peyv was developed by Merg, a developer of Hevpar, and is published by Hevpar
 - "Check with Peyv" in the text selection menu of every app: the corrected text
   goes back where it came from.
 - A personal list of words for each language.
-- Interface in Kurmanji, German and English.
+- Interface in Kurmanji, Turkish, English, German, Arabic and Persian, the same
+  languages as Peyv for the desktop. Kurmanji is the default.
+- The same welcome card as on the desktop when the app is opened from the
+  launcher. It closes after a moment or on a tap.
 
 ## Privacy
 

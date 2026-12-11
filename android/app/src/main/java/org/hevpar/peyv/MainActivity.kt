@@ -11,6 +11,12 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.EnterTransition
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.consumeWindowInsets
@@ -61,6 +67,7 @@ import org.hevpar.peyv.ui.EditorField
 import org.hevpar.peyv.ui.EditorState
 import org.hevpar.peyv.ui.PersonalDictionaryDialog
 import org.hevpar.peyv.ui.PeyvTheme
+import org.hevpar.peyv.ui.WelcomeScreen
 import org.hevpar.peyv.ui.StatusBar
 import org.hevpar.peyv.ui.SuggestionBar
 import org.hevpar.peyv.ui.TextSizeDialog
@@ -77,6 +84,7 @@ class MainActivity : ComponentActivity() {
     private var crlf = false
     private var afterCreate: (() -> Unit)? = null
     private var pendingIntentText by mutableStateOf<Incoming?>(null)
+    private var welcome by mutableStateOf(false)
     private var saveJob: Job? = null
 
     override fun attachBaseContext(newBase: Context) {
@@ -97,9 +105,32 @@ class MainActivity : ComponentActivity() {
         docName = draft.name
         dirty = draft.dirty
         crlf = draft.crlf
-        if (savedInstanceState == null) handleIntent(intent)
+        if (savedInstanceState == null) {
+            // The welcome card belongs to opening Peyv from the launcher, not
+            // to text or files handed over by another app.
+            val action = intent?.action
+            welcome = action == null || action == Intent.ACTION_MAIN
+            handleIntent(intent)
+        } else {
+            welcome = savedInstanceState.getBoolean(KEY_WELCOME, false)
+        }
 
-        setContent { PeyvTheme { MainScreen() } }
+        setContent {
+            PeyvTheme {
+                Box(Modifier.fillMaxSize()) {
+                    MainScreen()
+                    BackHandler(enabled = welcome) { welcome = false }
+                    AnimatedVisibility(visible = welcome, enter = EnterTransition.None, exit = fadeOut(tween(350))) {
+                        WelcomeScreen(onDone = { welcome = false })
+                    }
+                }
+            }
+        }
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putBoolean(KEY_WELCOME, welcome)
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -256,7 +287,7 @@ class MainActivity : ComponentActivity() {
             if (dirty && editor.value.text.isNotBlank()) afterDiscard = action else action()
         }
 
-        LaunchedEffect(Unit) { if (editor.value.text.isEmpty()) focus.requestFocus() }
+        LaunchedEffect(welcome) { if (!welcome && editor.value.text.isEmpty()) focus.requestFocus() }
 
         Scaffold(
             topBar = {
@@ -392,6 +423,10 @@ class MainActivity : ComponentActivity() {
             }) { dialog = null }
             "about" -> AboutDialog { dialog = null }
         }
+    }
+
+    private companion object {
+        const val KEY_WELCOME = "welcome"
     }
 }
 

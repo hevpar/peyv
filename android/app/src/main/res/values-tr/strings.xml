@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="editor_placeholder">Buraya yazın…</string>
+    <string name="editor_label">Metin</string>
+    <string name="no_suggestions">Öneri yok</string>
+    <string name="add_to_dictionary">Kelimelerime ekle</string>
+    <string name="ignore">Yok say</string>
+    <plurals name="words">
+        <item quantity="one">%d kelime</item>
+        <item quantity="other">%d kelime</item>
+    </plurals>
+    <plurals name="errors">
+        <item quantity="one">%d hata</item>
+        <item quantity="other">%d hata</item>
+    </plurals>
+    <string name="next_error">Sonraki hata</string>
+    <string name="no_errors">Hata yok</string>
+    <string name="loading_dictionary">Sözlük yükleniyor…</string>
+    <string name="dictionary_failed">Sözlük yüklenemedi</string>
+    <string name="not_utf8">Bu dosya UTF-8 değil. Peyv onu Windows metni olarak açtı. Aslını korumak için “Farklı kaydet” seçeneğini kullanın.</string>
+    <string name="untitled">Yeni belge</string>
+    <string name="check_language">Yazım dili</string>
+    <string name="share">Paylaş</string>
+    <string name="more">Diğer</string>
+    <string name="new_document">Yeni belge</string>
+    <string name="open">Aç</string>
+    <string name="save">Kaydet</string>
+    <string name="save_as">Farklı kaydet</string>
+    <string name="my_dictionary">Kelimelerim</string>
+    <string name="my_dictionary_empty">Henüz kelime yok. Sözlüğünüze eklediğiniz kelimeler burada görünür.</string>
+    <string name="remove_word">Kaldır: %s</string>
+    <string name="text_size">Yazı boyutu</string>
+    <string name="text_size_sample">Hoş geldiniz! Bu bir örnek metindir.</string>
+    <string name="app_language">Uygulama dili</string>
+    <string name="lang_ku">Kurmancca</string>
+    <string name="lang_de">Almanca</string>
+    <string name="lang_en">İngilizce</string>
+    <string name="about">Peyv hakkında</string>
+    <string name="about_text">Peyv ile telefonunuzda Kurmancca yazar ve yazımı denetlersiniz. İnternetsiz çalışır ve hiçbir şey göndermez. Metinleriniz sizde kalır.</string>
+    <string name="about_credits">Peyv\'i Hevpar geliştiricilerinden Merg geliştirdi. Kurmancca sözlük: Sina Ahmadi\'nin KurdishHunspell çalışması (CC BY-SA 4.0). Almanca: igerman98 (GPL). İngilizce: SCOWL (MIT ve BSD). Yazım denetimi: Hunspell (LGPL ve MPL). Peyv, GNU GPL sürüm 3 veya sonrası ile lisanslanmış özgür bir yazılımdır.</string>
+    <string name="unsaved_title">Kaydedilmedi</string>
+    <string name="unsaved_text">Değişiklikleriniz henüz kaydedilmedi. Silinsin mi?</string>
+    <string name="discard">Sil</string>
+    <string name="cancel">İptal</string>
+    <string name="close">Kapat</string>
+    <string name="saved">Kaydedildi</string>
+    <string name="save_failed">Kaydedilemedi</string>
+    <string name="open_failed">Dosya açılamadı</string>
+    <string name="process_text_title">Yazımı denetle</string>
+    <string name="process_text_label">Peyv ile denetle</string>
+    <string name="apply">Uygula</string>
+    <string name="copy">Kopyala</string>
+    <string name="welcome_image_label">Abdullah Öcalan portresi</string>
+    <string name="welcome_quote">“Yazı yazabilmek için ruhun dolup taşması gerekir.”</string>
+</resources>
