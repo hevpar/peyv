@@ -1,0 +1,12 @@
+{
+  "name": "PEYV",
+  "short_name": "PEYV",
+  "description": "Kurmancî merkezli çevrimdışı belge ve çeviri aracı",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f2ef",
+  "theme_color": "#f7f7f5",
+  "icons": [
+    { "src": "/peyv-icon.png", "sizes": "any", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

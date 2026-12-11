@@ -1,0 +1,89 @@
+/* PEYV 0.10.1: desktop layouts that adapt before the document canvas is squeezed. */
+@media (max-width: 1180px) {
+  .sidebar {
+    position: absolute;
+    inset: 0 auto 0 0;
+    box-shadow: 8px 0 20px #0002;
+  }
+
+  .sidebar.closed {
+    margin-left: -240px;
+  }
+
+  [dir="rtl"] .sidebar {
+    inset: 0 0 0 auto;
+    box-shadow: -8px 0 20px #0002;
+  }
+
+  [dir="rtl"] .sidebar.closed {
+    margin-left: 0;
+    margin-right: -240px;
+  }
+
+  .canvas-area {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  html,
+  body,
+  #root,
+  .app-shell {
+    min-width: 0;
+    max-width: 100vw;
+  }
+
+  .app-shell {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: hidden;
+  }
+
+  .topbar,
+  .tabs,
+  .ribbon,
+  .workspace,
+  .statusbar {
+    width: 100%;
+    min-width: 0;
+    max-width: 100vw;
+  }
+
+  .topbar {
+    overflow: hidden;
+  }
+
+  .tabs,
+  .ribbon {
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .page-wrap,
+  .page-guide-layer,
+  .page-overlay-layer,
+  .page {
+    max-width: 860px;
+  }
+
+  .top-actions {
+    min-width: 0;
+  }
+
+  .tabs,
+  .ribbon {
+    scrollbar-width: thin;
+  }
+}
+
+@media (max-height: 700px) {
+  .canvas-area {
+    padding-bottom: 36px;
+  }
+
+  .feedback-launcher {
+    bottom: 40px;
+  }
+}

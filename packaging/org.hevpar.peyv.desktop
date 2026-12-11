@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Peyv
+GenericName=Document editor
+GenericName[ku]=Nivîsandina belgeyan
+GenericName[de]=Dokumenteditor
+Comment=Offline document editor and spell checker for Kurmanji Kurdish
+Comment[ku]=Nivîsandin û rastnivîsa Kurmancî, bêyî înternetê
+Comment[de]=Editor mit Rechtschreibprüfung für Kurmancî, ohne Internet
+Exec=peyv %F
+Icon=org.hevpar.peyv
+Terminal=false
+Categories=Office;WordProcessor;
+MimeType=application/x-peyv-document;application/x-peyv-hejmar;
+Keywords=Kurdish;Kurmanji;Kurmancî;Kurdî;spell;editor;
+StartupWMClass=Peyv

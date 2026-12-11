@@ -1,0 +1,19 @@
+{
+  "name": "peyv",
+  "productName": "Peyv",
+  "version": "0.10.4",
+  "private": true,
+  "type": "module",
+  "description": "Peyv: an offline document editor and spell checker centred on Kurmanji Kurdish",
+  "author": {
+    "name": "Hevpar",
+    "url": "https://hevpar.github.io"
+  },
+  "contributors": [
+    "Merg"
+  ],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://hevpar.github.io",
+  "desktopName": "org.hevpar.peyv.desktop",
+  "main": "electron/main.cjs"
+}

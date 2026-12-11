@@ -1,0 +1,11 @@
+#!/bin/sh
+# Starts Peyv from the AppImage.
+HERE="$(dirname "$(readlink -f "$0")")"
+EXTRA=""
+# Chromium's sandbox needs unprivileged user namespaces when chrome-sandbox
+# cannot be setuid root (always the case inside an AppImage).
+if ! unshare --user --map-root-user true >/dev/null 2>&1; then
+  echo "Peyv: user namespaces are not available, starting without the Chromium sandbox." >&2
+  EXTRA="--no-sandbox"
+fi
+exec "$HERE/opt/Peyv/peyv" $EXTRA "$@"
