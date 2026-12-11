@@ -22,6 +22,8 @@ either version 3 of the License, or (at your option) any later version. See
   0.10.4 the user interface is maintained in the form found in `app/dist/`.
 - `packaging/`: files and the script to build the Linux and Windows packages.
 - `third-party-sources/`: sources of third-party parts whose license asks for it.
+- `android/`: Peyv for Android, a writing app with the same Kurmanji spell checking
+  (Kotlin, Jetpack Compose, Hunspell). See `android/README.md`.
 
 ## Building
 

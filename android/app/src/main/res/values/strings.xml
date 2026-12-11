@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Peyv</string>
+    <string name="editor_placeholder">Write here…</string>
+    <string name="editor_label">Text</string>
+    <string name="no_suggestions">No suggestions</string>
+    <string name="add_to_dictionary">Add to my words</string>
+    <string name="ignore">Ignore</string>
+    <plurals name="words">
+        <item quantity="one">%d word</item>
+        <item quantity="other">%d words</item>
+    </plurals>
+    <plurals name="errors">
+        <item quantity="one">%d mistake</item>
+        <item quantity="other">%d mistakes</item>
+    </plurals>
+    <string name="next_error">Next mistake</string>
+    <string name="no_errors">No mistakes</string>
+    <string name="loading_dictionary">Loading dictionary…</string>
+    <string name="dictionary_failed">Dictionary could not be loaded</string>
+    <string name="not_utf8">The file is not UTF-8. Peyv opened it as Windows text. Use “Save as” to keep the original.</string>
+    <string name="untitled">New document</string>
+    <string name="check_language">Spelling language</string>
+    <string name="share">Share</string>
+    <string name="more">More</string>
+    <string name="new_document">New document</string>
+    <string name="open">Open</string>
+    <string name="save">Save</string>
+    <string name="save_as">Save as</string>
+    <string name="my_dictionary">My words</string>
+    <string name="my_dictionary_empty">No words yet. Words you add to your dictionary appear here.</string>
+    <string name="remove_word">Remove %s</string>
+    <string name="text_size">Text size</string>
+    <string name="text_size_sample">Welcome! This is a sample text.</string>
+    <string name="app_language">App language</string>
+    <string name="lang_system">Same as phone</string>
+    <string name="lang_ku">Kurmanji</string>
+    <string name="lang_de">German</string>
+    <string name="lang_en">English</string>
+    <string name="about">About Peyv</string>
+    <string name="about_text">Peyv is for writing Kurmanji and checking its spelling on your phone. It works without the internet and sends nothing. Your texts stay with you.</string>
+    <string name="about_credits">Peyv was developed by Merg, a developer of Hevpar. Kurmanji dictionary: KurdishHunspell by Sina Ahmadi (CC BY-SA 4.0). German: igerman98 (GPL). English: SCOWL (MIT and BSD). Spell checking: Hunspell (LGPL and MPL). Peyv is free software under the GNU GPL version 3 or later.</string>
+    <string name="unsaved_title">Not saved</string>
+    <string name="unsaved_text">Your changes have not been saved yet. Discard them?</string>
+    <string name="discard">Discard</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="saved">Saved</string>
+    <string name="save_failed">Could not save</string>
+    <string name="open_failed">Could not open the file</string>
+    <string name="process_text_title">Check spelling</string>
+    <string name="process_text_label">Check with Peyv</string>
+    <string name="apply">Apply</string>
+    <string name="copy">Copy</string>
+</resources>

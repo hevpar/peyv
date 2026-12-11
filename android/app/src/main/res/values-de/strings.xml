@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="editor_placeholder">Hier schreiben…</string>
+    <string name="editor_label">Text</string>
+    <string name="no_suggestions">Keine Vorschläge</string>
+    <string name="add_to_dictionary">Zu meinen Wörtern</string>
+    <string name="ignore">Ignorieren</string>
+    <plurals name="words">
+        <item quantity="one">%d Wort</item>
+        <item quantity="other">%d Wörter</item>
+    </plurals>
+    <plurals name="errors">
+        <item quantity="one">%d Fehler</item>
+        <item quantity="other">%d Fehler</item>
+    </plurals>
+    <string name="next_error">Nächster Fehler</string>
+    <string name="no_errors">Keine Fehler</string>
+    <string name="loading_dictionary">Wörterbuch wird geladen…</string>
+    <string name="dictionary_failed">Wörterbuch ließ sich nicht laden</string>
+    <string name="not_utf8">Die Datei ist nicht UTF-8. Peyv hat sie als Windows-Text geöffnet. Mit „Speichern unter“ bleibt das Original erhalten.</string>
+    <string name="untitled">Neues Dokument</string>
+    <string name="check_language">Sprache der Prüfung</string>
+    <string name="share">Teilen</string>
+    <string name="more">Mehr</string>
+    <string name="new_document">Neues Dokument</string>
+    <string name="open">Öffnen</string>
+    <string name="save">Speichern</string>
+    <string name="save_as">Speichern unter</string>
+    <string name="my_dictionary">Meine Wörter</string>
+    <string name="my_dictionary_empty">Noch keine Wörter. Wörter, die du hinzufügst, erscheinen hier.</string>
+    <string name="remove_word">%s entfernen</string>
+    <string name="text_size">Schriftgröße</string>
+    <string name="text_size_sample">Willkommen! Das ist ein Beispieltext.</string>
+    <string name="app_language">Sprache der App</string>
+    <string name="lang_system">Wie das Telefon</string>
+    <string name="lang_ku">Kurmancî</string>
+    <string name="lang_de">Deutsch</string>
+    <string name="lang_en">Englisch</string>
+    <string name="about">Über Peyv</string>
+    <string name="about_text">Mit Peyv schreibst du Kurmancî und prüfst die Rechtschreibung auf deinem Telefon. Peyv arbeitet ohne Internet und sendet nichts. Deine Texte bleiben bei dir.</string>
+    <string name="about_credits">Peyv hat Merg entwickelt, ein Entwickler von Hevpar. Wörterbuch Kurmancî: KurdishHunspell von Sina Ahmadi (CC BY-SA 4.0). Deutsch: igerman98 (GPL). Englisch: SCOWL (MIT und BSD). Rechtschreibprüfung: Hunspell (LGPL und MPL). Peyv ist freie Software unter der GNU GPL Version 3 oder neuer.</string>
+    <string name="unsaved_title">Nicht gespeichert</string>
+    <string name="unsaved_text">Deine Änderungen sind noch nicht gespeichert. Verwerfen?</string>
+    <string name="discard">Verwerfen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="close">Schließen</string>
+    <string name="saved">Gespeichert</string>
+    <string name="save_failed">Speichern fehlgeschlagen</string>
+    <string name="open_failed">Datei ließ sich nicht öffnen</string>
+    <string name="process_text_title">Rechtschreibung prüfen</string>
+    <string name="process_text_label">Mit Peyv prüfen</string>
+    <string name="apply">Übernehmen</string>
+    <string name="copy">Kopieren</string>
+</resources>

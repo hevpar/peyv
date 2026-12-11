@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="editor_placeholder">Li vir binivîse…</string>
+    <string name="editor_label">Nivîs</string>
+    <string name="no_suggestions">Pêşniyar nehat dîtin</string>
+    <string name="add_to_dictionary">Têxe peyvên min</string>
+    <string name="ignore">Guh nede</string>
+    <plurals name="words">
+        <item quantity="one">%d peyv</item>
+        <item quantity="other">%d peyv</item>
+    </plurals>
+    <plurals name="errors">
+        <item quantity="one">%d çewtî</item>
+        <item quantity="other">%d çewtî</item>
+    </plurals>
+    <string name="next_error">Çewtiya din</string>
+    <string name="no_errors">Çewtî tune</string>
+    <string name="loading_dictionary">Ferheng tê barkirin…</string>
+    <string name="dictionary_failed">Ferheng nehat barkirin</string>
+    <string name="not_utf8">Ev pel ne UTF-8 ye. Peyv ew wek nivîsa Windowsê vekir. Bi „Bi navekî din tomar bike“ pelê kevn wek xwe dimîne.</string>
+    <string name="untitled">Belgeya nû</string>
+    <string name="check_language">Zimanê rastnivîsê</string>
+    <string name="share">Parve bike</string>
+    <string name="more">Zêdetir</string>
+    <string name="new_document">Belgeya nû</string>
+    <string name="open">Veke</string>
+    <string name="save">Tomar bike</string>
+    <string name="save_as">Bi navekî din tomar bike</string>
+    <string name="my_dictionary">Peyvên min</string>
+    <string name="my_dictionary_empty">Hê peyv tune ne. Peyvên ku tu zêde dikî, li vir xuya dibin.</string>
+    <string name="remove_word">%s jê bibe</string>
+    <string name="text_size">Mezinahiya nivîsê</string>
+    <string name="text_size_sample">Bi xêr hatî! Ev nivîseke mînak e.</string>
+    <string name="app_language">Zimanê sepanê</string>
+    <string name="lang_system">Wek telefonê</string>
+    <string name="lang_ku">Kurmancî</string>
+    <string name="lang_de">Almanî</string>
+    <string name="lang_en">Îngilîzî</string>
+    <string name="about">Derbarê Peyvê de</string>
+    <string name="about_text">Bi Peyvê tu bi kurmancî dinivîsî û rastnivîsê li ser telefona xwe kontrol dikî. Peyv bêyî înternetê dixebite û tiştekî naşîne. Nivîsên te li cem te dimînin.</string>
+    <string name="about_credits">Merg, pêşdebirekî Hevparê, Peyv pêş xist. Ferhenga kurmancî: KurdishHunspell ji Sina Ahmadi (CC BY-SA 4.0). Almanî: igerman98 (GPL). Îngilîzî: SCOWL (MIT û BSD). Kontrola rastnivîsê: Hunspell (LGPL û MPL). Peyv nermalaveke azad e, bi lîsansa GNU GPL guhertina 3 an nûtir.</string>
+    <string name="unsaved_title">Nehatiye tomarkirin</string>
+    <string name="unsaved_text">Guhertinên te hê nehatine tomarkirin. Tu dixwazî wan bavêjî?</string>
+    <string name="discard">Bavêje</string>
+    <string name="cancel">Betal bike</string>
+    <string name="close">Bigire</string>
+    <string name="saved">Hat tomarkirin</string>
+    <string name="save_failed">Nehat tomarkirin</string>
+    <string name="open_failed">Pel nehat vekirin</string>
+    <string name="process_text_title">Rastnivîsê kontrol bike</string>
+    <string name="process_text_label">Bi Peyvê kontrol bike</string>
+    <string name="apply">Bi kar bîne</string>
+    <string name="copy">Kopî bike</string>
+</resources>
