@@ -5,7 +5,7 @@ Kurmanji, English, German, Turkish, Persian and Arabic on the device, opens and
 writes DOCX, PDF and XLSX, has a reader for books and a small spreadsheet
 (Hejmar). It works without an internet connection and sends nothing on its own.
 
-Peyv was developed by Merg and is published by Hevpar (https://hevpar.github.io).
+Peyv was developed by Merg, a developer of Hevpar, and is published by Hevpar (https://hevpar.github.io).
 
 ## License
 
