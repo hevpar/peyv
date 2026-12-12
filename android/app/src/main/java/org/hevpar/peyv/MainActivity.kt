@@ -128,6 +128,19 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    /**
+     * Android rebuilds the screen only when the new app language differs from
+     * the language the process runs with. On the first start Peyv shows
+     * Kurmanji while the process may still run with the phone language, so
+     * picking the phone language would change nothing. Rebuild it here when
+     * the system did not.
+     */
+    private fun ensureUiLanguage(code: String) {
+        window.decorView.postDelayed({
+            if (!isFinishing && !isDestroyed && resources.configuration.locales[0].language != code) recreate()
+        }, 400)
+    }
+
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
         outState.putBoolean(KEY_WELCOME, welcome)
@@ -419,7 +432,7 @@ class MainActivity : ComponentActivity() {
                 dialog = null
                 saveDraftNow()
                 Settings.setUiLanguage(this, code)
-                if (android.os.Build.VERSION.SDK_INT < 33) recreate()
+                if (android.os.Build.VERSION.SDK_INT < 33) recreate() else ensureUiLanguage(code)
             }) { dialog = null }
             "about" -> AboutDialog { dialog = null }
         }
